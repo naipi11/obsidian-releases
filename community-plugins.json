@@ -33549,5 +33549,12 @@
     "author": "Egor Chernobai",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Sync vault with ESP8266 server",
     "repo": "ch3z2z/Obsidian_ESP8266_Server"
+  },
+  {
+    "id": "onedrive-bidirectional-sync",
+    "name": "OneDrive Bidirectional Sync",
+    "author": "naipi11",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Synchronize vault files across devices through a private OneDrive app folder.",
+    "repo": "naipi11/onedrive-bidirectional-sync"
   }
 ]
